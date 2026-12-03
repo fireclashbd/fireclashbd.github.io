@@ -217,9 +217,9 @@ export const AppMetaData: AppSpecs = {
   apkVersion: "v2.1.0",
   fileSize: "~28MB",
   androidOs: "8.0+",
-  activeGamers: "60+",
-  totalPricePaid: "৳6K+",
-  tournamentsDone: "35+",
+  activeGamers: "75+",
+  totalPricePaid: "৳7K+",
+  tournamentsDone: "50+",
   downloadUrl: "https://github.com/fireclashbd/fireclashbd.github.io/releases/latest/download/fire_clash_bd.apk"
 };
 
