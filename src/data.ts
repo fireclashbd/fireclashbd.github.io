@@ -25,7 +25,7 @@ export const FeaturesList = [
     id: "trusted",
     iconName: "ShieldCheck",
     title: "Trusted Platform",
-    description: "Bangladesh's most transparent and verified Free Fire tournament provider, securing player scores & results matches objectively."
+    description: "Bangladesh's most transparent and verified Free Fire tournament provider, securing player scores & results objectively."
   },
   {
     id: "payments",
@@ -45,30 +45,30 @@ export const FeaturesList = [
     title: "Auto Deposit System",
     description: "No manual admin checking delays. Instantly load money into your in-app wallet anytime with automatic instant BDT gateway."
   },
-  // {
-  //   id: "rewards",
-  //   iconName: "Award",
-  //   title: "Real Prize Money",
-  //   description: "Compete with Bangladeshi esports stars and transform your gaming skills into actual cash prizes, paid out on standard mobile bank methods."
-  // },
-  // {
-  //   id: "fairplay",
-  //   iconName: "Scale",
-  //   title: "Fair Play System",
-  //   description: "Advanced match room observation, anti-colleague system, and hardware tracking guarantees a level playing field for standard gamers."
-  // },
-  // {
-  //   id: "support",
-  //   iconName: "Headphones",
-  //   title: "24/7 Dedicated Support",
-  //   description: "Have any questions or match disputes? Reach out to our specialized support staff instantly via active in-app chat or Messenger support."
-  // },
-  // {
-  //   id: "instant",
-  //   iconName: "PlayCircle",
-  //   title: "Instant Match Joining",
-  //   description: "Receive match room IDs and passwords automatically in the app precisely 10 minutes prior to match schedule. Click & join."
-  // }
+  {
+    id: "rewards",
+    iconName: "Award",
+    title: "Real Prize Money",
+    description: "Compete with Bangladeshi esports stars and transform your gaming skills into actual cash prizes, paid out on standard mobile bank methods."
+  },
+  {
+    id: "fairplay",
+    iconName: "Scale",
+    title: "Fair Play System",
+    description: "Advanced match room observation, anti-colleague system, and hardware tracking guarantees a level playing field for standard gamers."
+  },
+  {
+    id: "support",
+    iconName: "Headphones",
+    title: "24/7 Dedicated Support",
+    description: "Have any questions or match disputes? Reach out to our specialized support staff instantly via active in-app chat or Messenger support."
+  },
+  {
+    id: "instant",
+    iconName: "PlayCircle",
+    title: "Instant Match Joining",
+    description: "Receive match room IDs and passwords automatically in the app precisely 10 minutes prior to match schedule. Click & join."
+  }
 ];
 
 export interface PolicyItem {
@@ -217,9 +217,8 @@ export const AppMetaData: AppSpecs = {
   apkVersion: "v2.1.0",
   fileSize: "~28MB",
   androidOs: "8.0+",
-  activeGamers: "60+",
-  totalPricePaid: "৳6K+",
-  tournamentsDone: "35+",
+  activeGamers: "75+",
+  totalPricePaid: "৳7K+",
+  tournamentsDone: "50+",
   downloadUrl: "https://github.com/fireclashbd/fireclashbd.github.io/releases/latest/download/fire_clash_bd.apk"
 };
-
