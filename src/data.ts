@@ -214,11 +214,11 @@ export interface AppSpecs {
 // EDITABLE SPECIFICATIONS FOR THE MOBILE APP
 export const AppMetaData: AppSpecs = {
   tagline: "Every Match Matters.",
-  apkVersion: "v2.1.0",
-  fileSize: "~28MB",
+  apkVersion: "v3.0.0",
+  fileSize: "~15MB",
   androidOs: "8.0+",
   activeGamers: "75+",
-  totalPricePaid: "৳7K+",
-  tournamentsDone: "50+",
+  totalPricePaid: "৳10K+",
+  tournamentsDone: "60+",
   downloadUrl: "https://github.com/fireclashbd/fireclashbd.github.io/releases/latest/download/fire_clash_bd.apk"
 };
