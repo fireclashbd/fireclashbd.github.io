@@ -104,26 +104,32 @@ export const PolicyList: PolicyItem[] = [
     content: "Users are responsible for entering correct payment information. Deposits are verified manually or automatically. Wrong transaction IDs may cause delays. Withdrawal processing time may vary. Fraudulent payment activity will result in account suspension. Fire Clash BD reserves the right to hold transactions for security verification."
   },
   {
+    id: "withdrawal-fee",
+    title: "6. Withdrawal Platform Charge",
+    content: "A 5% platform charge applies to every withdrawal. This charge is calculated based on the total withdrawal amount.\n\nThis fee helps prevent excessive withdrawal requests and ensures that Fire Clash BD is used primarily for esports tournaments rather than as a general money transfer service."
+  },
+  {
     id: "rules",
-    title: "6. Tournament Rules",
+    title: "7. Tournament Rules",
     content: "Each tournament may have its own rules and requirements. Users must: join matches on time, follow room rules, respect admins and other players, and avoid toxic behavior. Failure to follow tournament rules may result in disqualification."
   },
   {
     id: "age-limit",
-    title: "7. Age Requirement",
+    title: "8. Age Requirement",
     content: "Users should be at least 18 years old to use the platform. Users under local legal age should use the app with guardian permission."
   },
   {
     id: "changes",
-    title: "8. Changes to Policy",
+    title: "9. Changes to Policy",
     content: "Fire Clash BD may update these policies at any time without prior notice. Continued use of the app means you accept the updated terms."
   },
   {
     id: "support",
-    title: "9. Contact & Support",
+    title: "10. Contact & Support",
     content: "For support or account-related issues, contact the Fire Clash BD support team through the official app or official social platforms.\n\nThank you for using Fire Clash BD. Play fair. Compete hard. Win with skill."
   }
 ];
+
 
 export const SocialMediaList = [
   {
@@ -214,11 +220,11 @@ export interface AppSpecs {
 // EDITABLE SPECIFICATIONS FOR THE MOBILE APP
 export const AppMetaData: AppSpecs = {
   tagline: "Every Match Matters.",
-  apkVersion: "v2.1.0",
-  fileSize: "~28MB",
+  apkVersion: "v3.0.0",
+  fileSize: "~15MB",
   androidOs: "8.0+",
   activeGamers: "75+",
-  totalPricePaid: "৳7K+",
-  tournamentsDone: "50+",
+  totalPricePaid: "৳10K+",
+  tournamentsDone: "60+",
   downloadUrl: "https://github.com/fireclashbd/fireclashbd.github.io/releases/latest/download/fire_clash_bd.apk"
 };
