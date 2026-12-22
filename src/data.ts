@@ -220,8 +220,8 @@ export interface AppSpecs {
 // EDITABLE SPECIFICATIONS FOR THE MOBILE APP
 export const AppMetaData: AppSpecs = {
   tagline: "Every Match Matters.",
-  apkVersion: "v3.0.0",
-  fileSize: "~15MB",
+  apkVersion: "v3.1.0",
+  fileSize: "~16MB",
   androidOs: "8.0+",
   activeGamers: "75+",
   totalPricePaid: "৳10K+",
